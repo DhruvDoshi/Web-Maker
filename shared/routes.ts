@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { insertInquirySchema, type Inquiry } from "./schema";
+import { insertInquirySchema, insertProjectSchema, type Inquiry, type Project } from "./schema";
 
 export const errorSchemas = {
   validation: z.object({
@@ -23,6 +23,15 @@ export const api = {
       },
     },
   },
+  projects: {
+    list: {
+      method: "GET" as const,
+      path: "/api/projects" as const,
+      responses: {
+        200: z.array(z.custom<Project>()),
+      },
+    },
+  },
 };
 
 export function buildUrl(path: string, params?: Record<string, string | number>): string {
@@ -39,3 +48,4 @@ export function buildUrl(path: string, params?: Record<string, string | number>)
 
 export type InquiryInput = z.infer<typeof api.inquiries.create.input>;
 export type InquiryResponse = z.infer<typeof api.inquiries.create.responses[201]>;
+export type ProjectResponse = z.infer<typeof api.projects.list.responses[200]>;

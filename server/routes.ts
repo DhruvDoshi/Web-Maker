@@ -24,5 +24,40 @@ export async function registerRoutes(
     }
   });
 
+  app.get(api.projects.list.path, async (req, res) => {
+    const projects = await storage.getProjects();
+    res.json(projects);
+  });
+
+  // Seed data function
+  async function seedData() {
+    const existingProjects = await storage.getProjects();
+    if (existingProjects.length === 0) {
+      await storage.createProject({
+        title: "Enterprise RAG Architecture",
+        description: "High-throughput retrieval-augmented generation system for regulatory compliance.",
+        category: "AI",
+        details: "Built with Python, LangChain, and ChromaDB on Azure AI infrastructure.",
+        technologies: ["Python", "LangChain", "RAG", "Azure AI", "Vector DBs"],
+      });
+      await storage.createProject({
+        title: "Quant Risk Engine",
+        description: "Real-time portfolio optimization and Monte Carlo risk modeling system.",
+        category: "Quant",
+        details: "Developed using R and SQL for high-stakes financial decision engines.",
+        technologies: ["R", "SQL", "Statistical Modeling", "Monte Carlo"],
+      });
+      await storage.createProject({
+        title: "Distributed Control Plane",
+        description: "Scalable cloud infrastructure as a control plane for autonomous agents.",
+        category: "Architecture",
+        details: "Containerized orchestration using Docker and Kubernetes on GCP.",
+        technologies: ["Go", "Kubernetes", "Docker", "GCP", "Terraform"],
+      });
+    }
+  }
+
+  seedData().catch(console.error);
+
   return httpServer;
 }
