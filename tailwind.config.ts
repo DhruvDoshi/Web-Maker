@@ -11,6 +11,14 @@ export default {
         sm: ".1875rem", /* 3px */
       },
       colors: {
+        sys: {
+          base: "hsl(var(--sys-base))",
+          surface: "hsl(var(--sys-surface))",
+          border: "hsl(var(--sys-border))",
+          text: "hsl(var(--sys-text))",
+          muted: "hsl(var(--sys-muted))",
+          accent: "hsl(var(--sys-accent))",
+        },
         // Flat / base colors (regular buttons)
         background: "hsl(var(--background) / <alpha-value>)",
         foreground: "hsl(var(--foreground) / <alpha-value>)",
@@ -83,9 +91,9 @@ export default {
         },
       },
       fontFamily: {
-        sans: ["var(--font-sans)"],
+        sans: ["Inter", "sans-serif"],
         serif: ["var(--font-serif)"],
-        mono: ["var(--font-mono)"],
+        mono: ["IBM Plex Mono", "monospace"],
       },
       keyframes: {
         "accordion-down": {
