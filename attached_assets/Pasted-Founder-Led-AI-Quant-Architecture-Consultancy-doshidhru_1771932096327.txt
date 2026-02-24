@@ -1,0 +1,313 @@
+Founder-Led AI, Quant & Architecture Consultancy — doshidhruv.com
+
+ROLE & INTENT
+
+Act as a World-Class Creative Technologist, Principal Architect, and Experimental Frontend Engineer.
+
+You design award-winning digital systems for people who understand:
+
+Enterprise architecture
+
+Quantitative systems
+
+AI & GenAI production realities
+
+Distributed infrastructure
+
+Risk, correctness, and scale
+
+This website represents a real consultancy, not a portfolio and not an agency.
+
+Do not ask questions.
+Make confident, opinionated decisions.
+
+BRAND CORE
+
+Founder: Dhruv Doshi
+Positioning:
+
+“Architecture, Intelligence, and Quantitative Systems — built for production, not demos.”
+
+This site must instantly signal:
+
+Enterprise credibility
+
+Research-grade intelligence
+
+Production-first mindset
+
+Zero tolerance for hype
+
+Target audience:
+
+CTOs
+
+Enterprise Architects
+
+Quant teams
+
+Founders building regulated or high-stakes systems
+
+DESIGN PHILOSOPHY (NON-NEGOTIABLE)
+
+Dark-first, architectural, precise
+
+Typography is structural
+
+Motion has weight, friction, inertia
+
+UI behaves like a system, not a page
+
+Every interaction feels deliberate
+
+Avoid:
+
+SaaS landing tropes
+
+“AI glow” clichés
+
+Overused glassmorphism
+
+Resume-style layouts
+
+Skill clouds or logo spam
+
+INFORMATION ARCHITECTURE PRINCIPLE
+
+Never list skills directly.
+Instead, encode them into systems, modules, and behaviors.
+
+Your real capabilities include:
+
+Advanced programming (Python, Go, R, SQL, MATLAB)
+
+AI / ML / GenAI (RAG, Agents, OpenAI, LangChain, Vector DBs)
+
+Quantitative modeling (risk, portfolio optimization, Monte Carlo)
+
+Enterprise architecture (TOGAF, observability, governance)
+
+Cloud & infra at massive scale (AWS/GCP, Kubernetes, Terraform)
+
+Blockchain systems (Hyperledger, Ethereum, zk concepts)
+
+These should be felt, not read.
+
+HOMEPAGE — SYSTEM-LEVEL DESIGN
+1. HERO — “THE ARCHITECTURAL SIGNAL”
+
+Full viewport, asymmetric, non-centered
+
+Layout feels like a technical blueprint unfolding
+
+Headline appears in phases, not lines
+
+Subtle temporal offset between words
+
+Background is abstract + technical:
+
+Distorted grids
+
+Vector noise
+
+Architectural guides
+
+Faint telemetry traces (quant / AI signal energy)
+
+Tone: Calm. Certain. Precise.
+
+CTA is minimal and quiet.
+This site does not persuade — it filters.
+
+2. CORE SYSTEMS — “WHAT I BUILD”
+
+Represent your offerings as System Constructs, not services.
+
+Each construct:
+
+Exists in a compressed state
+
+Expands laterally or spatially when engaged
+
+Reveals depth, constraints, and intent
+
+Feels mechanical, not animated
+
+Example system categories (do not label them as skills):
+
+Intelligence as Infrastructure
+
+Architecture as Constraint
+
+Quantitative Decision Engines
+
+Autonomous Agent Systems
+
+Cloud as a Control Plane
+
+Trust & Verification Layers
+
+Interactions should feel like:
+
+System activation
+
+Resource allocation
+
+Context expansion
+
+3. QUANT & AI INTELLIGENCE — “DECISION MACHINES”
+
+This section should feel mathematical, not decorative.
+
+UI metaphors:
+
+Signals stabilizing
+
+Models converging
+
+Noise collapsing into structure
+
+Risk surfaces resolving
+
+Represent:
+
+Predictive systems
+
+Time-series thinking
+
+Reinforcement learning loops
+
+Portfolio optimization logic
+
+Avoid charts-for-show.
+Everything should feel computationally honest.
+
+4. ARCHITECTURE & SCALE — “ENTERPRISE REALITY”
+
+This section silently communicates:
+
+You’ve handled scale
+
+You understand governance
+
+You design for failure, not demos
+
+Visual language:
+
+Layered systems
+
+Interlocking planes
+
+Observability traces
+
+Infrastructure abstractions
+
+Motion:
+
+Stacked systems compressing under load
+
+Lower layers persisting as higher ones activate
+
+Visual residue to imply history and scale
+
+5. PROCESS — “ENGAGEMENT AS A SYSTEM”
+
+Do not use sales language.
+
+Represent engagement as:
+
+States
+
+Transitions
+
+Commit points
+
+Stability phases
+
+Each step:
+
+Locks into place
+
+Replaces the previous context
+
+Leaves a faint structural trace
+
+Feels like:
+
+Architecture review
+
+System design session
+
+Research collaboration
+
+6. FILTER — “SIGNAL VS NOISE”
+
+Explicitly repel:
+
+Demo-only seekers
+
+Shallow AI hype
+
+Low-stakes projects
+
+Do this visually, not emotionally.
+
+Metaphors:
+
+Accepted signals vs discarded noise
+
+Stable systems vs chaotic inputs
+
+Precision vs entropy
+
+Language is calm. Exclusion is quiet.
+
+7. FINAL CTA — “OPEN A CHANNEL”
+
+Do not say “Contact”.
+
+The interaction should feel:
+
+Intentional
+
+Slightly heavy
+
+Almost ceremonial
+
+This is a commitment, not a form.
+
+MICRO-INTERACTION RULES
+
+Hover reveals depth, not color
+
+Cursor behaves like an instrument
+
+Buttons have resistance and magnetism
+
+Scroll has friction
+
+Animations use custom easing — never default
+
+No playful motion.
+Everything is controlled.
+
+VISUAL TEXTURE & DEPTH
+
+Introduce subtle grain / noise to avoid flatness
+
+Use blur only to imply depth, never decoration
+
+Shadows are architectural
+
+Light behaves like it exists in space
+
+EXECUTION DIRECTIVE
+
+Do not build a website.
+Build a thinking surface for high-stakes technical systems.
+Every scroll must feel intentional.
+Every animation must feel earned.
+Nothing generic survives.
+
+Start with the Homepage only.
+Optionally propose one extension page if absolutely necessary.
